@@ -1,0 +1,111 @@
+/* ===== COLOR SETTINGS (change colors here, in one place) ===== */
+:root {
+  --white: #ffffff;
+  --black: #0a0a0a;
+  --purple: #7c3aed;        /* the one accent color */
+  --purple-dark: #6d28d9;   /* darker purple for hover */
+  --gray-line: #e5e5e5; 
+  --font: 'Manrope', Arial, sans-serif;     /* thin borders */
+}
+
+* { box-sizing: border-box; }
+
+/* ===== PAGE ===== */
+body {
+  font-family: var(--font);
+  background: var(--white);     /* white background */
+  color: var(--black);          /* black text */
+  margin: 0;
+  padding-top: 80px;            /* room for the floating pill */
+}
+
+header { text-align: center; padding: 3rem 1rem 1rem; }
+header h1 { font-size: 2.4rem; letter-spacing: -0.02em; margin-bottom: 0.5rem; }
+header p { color: #555; }
+
+main { max-width: 700px; margin: 0 auto; padding: 1rem; }
+
+/* ===== PILL NAV BAR (black) ===== */
+.topbar {
+  position: fixed;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 100;
+  width: min(90%, 700px);
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: var(--black);     /* solid black pill */
+  color: var(--white);
+  font-weight: bold;
+  letter-spacing: 0.05em;
+}
+
+/* ===== SEARCH BOX AND BUTTON ===== */
+.search { display: flex; gap: 0.5rem; justify-content: center; }
+
+input, button { font-family: inherit;} 
+input {
+  padding: 0.7rem 1rem;
+  font-size: 1rem;
+  border: 2px solid var(--black);   /* sharp black outline */
+  border-radius: 999px;               /* small radius = sharper look */
+  background: var(--white);
+  color: var(--black);
+  min-height: 44px;
+}
+input:focus { outline: none; border-color: var(--purple); }
+
+button {
+  padding: 0.7rem 1.4rem;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 999px;
+  background: var(--purple);        /* purple Look up button */
+  color: var(--white);
+  cursor: pointer;
+  min-height: 44px;
+}
+button:hover { background: var(--purple-dark); }
+
+/* ===== RESULT CARDS ===== */
+.card {
+  background: var(--white);
+  border: 2px solid var(--black);
+  border-radius: 4px;
+  padding: 1rem 1.5rem;
+  margin-top: 1rem;
+}
+.card .value { font-size: 1.8rem; font-weight: bold; color: var(--purple); }
+
+/* ===== SLEEP-SCORE ===== */
+#scoreBtn { margin-top: 1.5rem; width: 100%; }
+
+.score-big {
+  font-size: 4.5rem;
+  font-weight: 800;
+  color: var(--purple);
+  text-align: center;
+  margin-top: 2rem;
+  line-height: 1;
+}
+.score-big span { font-size: 1.5rem; color: var(--black); }
+.score-label { text-align: center; font-weight: 700; margin: 0.5rem 0 1rem; }
+
+.info h3 { margin: 0 0 0.5rem; }
+.info p, .info li { line-height: 1.6; }
+.info ul { padding-left: 1.2rem; }
+
+
+/* ===== MOBILE ===== */
+@media (max-width: 600px) {
+  header h1 { font-size: 1.7rem; }
+  .search { flex-direction: column; }
+  .search input, .search button { width: 100%; }
+  .card .value { font-size: 1.5rem; }
+}
+
