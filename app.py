@@ -4,6 +4,7 @@
 ## Request will allow us to read through the data. 
 from flask import Flask, jsonify, request
 import requests 
+import os 
 
 
 # Create the web server object. 
@@ -14,7 +15,7 @@ app = Flask(__name__, static_folder="static", static_url_path="")
 # Include the yeay so we use the most recent data 
 # Numbers come from the ACS American Community Survey 
 # This survey runs every year and collects data on 
-CENSUS_KEY = "f4fe7fa6ecbdeb79aebd17fcc68a4245dcd0e52a"     # optional: paste your key between the quotes
+CENSUS_KEY = os.environ.get("CENSUS_KEY", "")    # optional: paste your key between the quotes
 YEAR = 2024 #The most recent year of data available from the ACS     
 
 
