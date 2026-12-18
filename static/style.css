@@ -109,3 +109,32 @@ button:hover { background: var(--purple-dark); }
   .card .value { font-size: 1.5rem; }
 }
 
+
+.site-footer {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.5rem 2rem;
+  margin-top: 4rem;
+  background: transparent;              /* blends into the page */
+  border-top: 1px solid rgba(128, 128, 128, 0.25);
+  font-family: "Manrope", sans-serif;
+  font-size: 0.8rem;
+  color: #8a8a8a;                       /* muted gray so it stays quiet */
+}
+
+.footer-name {
+  color: inherit;
+}
+
+.footer-school {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.footer-emblem {
+  height: 18px;
+  width: auto;
+  opacity: 0.7;
+}
