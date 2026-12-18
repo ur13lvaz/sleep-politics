@@ -138,3 +138,17 @@ button:hover { background: var(--purple-dark); }
   width: auto;
   opacity: 0.7;
 }
+
+html, body {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.site-footer {
+  margin-top: auto;   /* pushes the footer to the bottom */
+}
