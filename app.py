@@ -144,7 +144,7 @@ def lookup():
     # We read the information from income, commute total, depart total, and overnight stay 
     # we return that there was not enough information to make a decisnion
     if None in (income, commute_total, depart_total, overnight) or commute_total == 0 or depart_total == 0:
-        jsonify(error="Not enough data for that ZIP code.")
+       return jsonify(error="Not enough data for that ZIP code.")
 
     # Percentages (calculated once so the score uses the same numbers we display)
     long_commute_pct = round(100 * long_commute / commute_total, 1)
